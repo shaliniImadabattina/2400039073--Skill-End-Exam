@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Modal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .event-card {
+      padding: 10px;
+      margin: 10px;
+      background: #e3f2fd;
+      cursor: pointer;
+      width: 200px;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .modal-content {
+      background: white;
+      padding: 20px;
+      width: 300px;
+      margin: 100px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Upcoming Events</h2>
+
+  <div class="event-card" onclick="openModal('Tech Talk', 'React basics session')">
+    Tech Talk
+  </div>
+
+  <div class="event-card" onclick="openModal('Workshop', 'Hands-on coding')">
+    Workshop
+  </div>
+
+  <!-- Modal -->
+  <div id="eventModal" class="modal">
+    <div class="modal-con
